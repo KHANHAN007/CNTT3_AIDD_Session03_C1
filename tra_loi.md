@@ -1,0 +1,1 @@
+Nếu Nam giao ngay, agent phải đoán bảng tính của chị Linh đang đọc những dòng nào, vị trí phần mới trong báo cáo, có tính việc đã xong nhưng chưa giao hay không, và mục đích chị dùng phần này. Nếu kết quả sai vì các điều đó, nguồn sai là yêu cầu và ngữ cảnh đầu vào chưa được Nam hỏi rõ, không phải thông tin mà agent có thể đọc từ mã nguồn hoặc test.
